@@ -105,24 +105,4 @@ world-energy-sql-analysis/
 ├── dataset/
 ├── sql/
 ├── docs/
-└── results/
 ```
-
----
-
-## 🚀 How to Run
-
-1. Execute `schema.sql` to create database and tables
-2. Import dataset (CSV files) into respective tables
-3. Run `analysis_queries.sql` for insights
-
----
-
-## 📌 Sample Business Questions Solved
-
-* Which countries contribute most to global emissions?
-* How have emissions changed over time?
-* What is the relationship between GDP and energy consumption?
-* Which countries are more emission-efficient?
-
----
