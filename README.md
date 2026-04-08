@@ -1,108 +1,134 @@
-# 🌍 World Energy Consumption Analysis using SQL
+# 🌍 World Energy Consumption Analysis (SQL Project)
 
-## 📌 Overview
+## 📊 Project Overview
 
-This project performs an in-depth analysis of global energy consumption, production, emissions, GDP, and population data using SQL. The goal is to uncover trends, identify key contributors to emissions, and understand the relationship between economic growth, population dynamics, and environmental impact.
+This project analyzes global energy consumption, production, emissions, GDP, and population data using SQL.
+The objective is to uncover trends, compare countries, and generate meaningful business insights related to energy usage and environmental impact.
 
 ---
 
 ## 🎯 Objectives
 
-* Analyze country-wise energy consumption and production patterns
-* Identify top contributors to global carbon emissions
-* Evaluate the relationship between GDP, population, and emissions
-* Perform year-over-year trend analysis
-* Measure efficiency using emission-to-GDP ratios
+* Analyze global energy consumption patterns
+* Identify top emission-contributing countries
+* Understand the relationship between GDP, population, and energy usage
+* Track trends over time
+* Evaluate efficiency using per capita and ratio-based metrics
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tools & Technologies
 
-* **Database:** MySQL
-* **Language:** SQL
-* **Tools:** MySQL Workbench, Excel
-* **Concepts Used:**
-
-  * Joins (INNER, LEFT, RIGHT)
-  * Aggregations
-  * Subqueries
-  * Common Table Expressions (CTEs)
-  * Window Functions (LAG, DENSE_RANK)
-
----
-
-## 🗂️ Database Schema
-
-The project is built on a relational database consisting of the following tables:
-
-* **Country** – Country names and codes
-* **Consumption** – Energy consumption by country/year/type
-* **Production** – Energy production data
-* **Emission_3** – Carbon emissions and per capita emissions
-* **GDP_3** – Economic indicators (GDP)
-* **Population** – Population statistics
-
----
-
-## 📊 Key Analyses
-
-### 🔹 Emission Analysis
-
-* Total emissions per country (latest year)
-* Emissions contribution by energy type
-
-### 🔹 Trend Analysis
-
-* Year-over-year global emission growth
-* Population vs emission growth trends
-
-### 🔹 Economic Analysis
-
-* GDP vs energy consumption trends
-* Top economies by energy usage
-
-### 🔹 Efficiency Metrics
-
-* Emission-to-GDP ratio by country
-* Comparative efficiency across nations
-
----
-
-## 📈 Key Insights
-
-* A small number of countries contribute the majority of global emissions
-* Fossil fuels (coal, petroleum) are the primary emission sources
-* Strong correlation exists between GDP and energy consumption
-* Emissions have shown a consistent upward trend over recent years
-* Population growth alone does not fully explain emission increases
-
----
-
-## ⚠️ Challenges
-
-* Handling missing and inconsistent data
-* Designing accurate joins across multiple tables
-* Managing complex calculations using window functions
-* Ensuring correct aggregation levels
-
----
-
-## 🧠 Learnings
-
-* Gained hands-on experience with real-world relational datasets
-* Strengthened SQL skills (CTEs, window functions, advanced joins)
-* Improved analytical thinking and problem-solving
-* Understood the importance of data validation and cleaning
+* SQL (MySQL)
+* MySQL Workbench
+* Excel / CSV
+* Relational Database Concepts
 
 ---
 
 ## 📁 Project Structure
 
 ```
-world-energy-sql-analysis/
+📁 World-Energy-SQL-Analysis
+│
+├── 📁 Datasets
+│   └── Raw dataset files (CSV format)
+│
+├── 📁 SQL
+│   ├── schema.sql
+│   ├── analysis_queries.sql
+│
+│
+├── 📁 Docs
+│   └── Project documentation / PPT
 │
 ├── README.md
-├── dataset/
-├── sql/
-├── docs/
 ```
+
+---
+
+## 📊 Key Metrics & Insights
+
+### 🌍 Global Emissions Trend
+
+* Emissions increased from **67,852 (2020)** to **74,161 (2023)**
+* Highest growth observed in **2021 (~4.60%)**
+
+---
+
+### 🏭 Top Emitting Countries
+
+* China → **~32% global emissions**
+* United States → Second highest
+* India → Third highest
+
+👉 Emissions are highly concentrated in a few countries
+
+---
+
+### ⚡ Energy Source Contribution
+
+* CO₂ emissions dominate globally
+* Major contributors:
+
+  * Coal
+  * Petroleum
+  * Natural Gas
+
+---
+
+### 📈 Economic Impact
+
+* Strong correlation between **GDP and energy consumption**
+* Larger economies consume more energy
+
+---
+
+### 👥 Population vs Emissions
+
+* High population → higher emissions (in many cases)
+* But efficiency and policies also play a role
+
+---
+
+### ⚖️ Efficiency Metrics
+
+* Emission-to-GDP ratio varies across countries
+* Per capita production is highest in:
+
+  * Qatar
+  * Norway
+  * Kuwait
+
+---
+
+## 🔍 SQL Concepts Used
+
+* Joins (multi-table joins)
+* Aggregations (SUM, AVG, COUNT)
+* Subqueries
+* CTEs
+* Window Functions
+
+---
+
+## 💡 Business Insights
+
+* Energy consumption is dominated by major economies
+* Fossil fuels remain primary energy sources
+* Per capita metrics give better insights than totals
+* Data helps in:
+
+  * Climate decision-making
+  * Energy optimization
+  * Sustainability planning
+
+---
+
+## ⚠️ Challenges
+
+* Handling multi-table joins
+* Data inconsistencies and missing values
+* Complex aggregations and trend calculations
+
+---
